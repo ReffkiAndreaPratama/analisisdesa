@@ -1,0 +1,257 @@
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║         LAPORAN ANALISIS POTENSI DESA SUKAMAJU                             ║
+║         Kuliah Kerja Nyata (KKN) — Universitas Nusantara                   ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+  Desa        : Sukamaju
+  Kecamatan   : Cikaret
+  Kabupaten   : Bogor, Jawa Barat
+  Periode KKN : 1–15 April 2024
+  Dibuat      : 06 May 2026, 14:27 WIB
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  RINGKASAN EKSEKUTIF
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Desa Sukamaju merupakan desa agraris dengan potensi ekonomi yang signifikan.
+  Dengan 1,223 jiwa penduduk dan 200 unit UMKM aktif, desa ini
+  menunjukkan pertumbuhan ekonomi yang konsisten dalam 5 tahun terakhir.
+  Sektor pertanian mendominasi, namun peluang digitalisasi dan pengembangan
+  produk lokal membuka ruang pertumbuhan yang lebih luas.
+
+  Temuan kunci:
+  • Pertumbuhan UMKM  : +37,9% (2020–2024)
+  • Penetrasi internet: 62% (meningkat dari 15% di 2020)
+  • Masalah utama     : Modal usaha & pemasaran (55% responden)
+  • Peluang terbesar  : Digitalisasi UMKM & pengembangan produk lokal
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BAB 1 — ANALISIS DEMOGRAFI
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Total Penduduk : 1,223 jiwa (312 KK)
+  Laki-laki      : 623 jiwa (50,9%)
+  Perempuan      : 600 jiwa (49,1%)
+  Rasio JK       : 1.04
+  Usia Produktif : ±~54% dari total penduduk
+
+  Analisis:
+  Desa Sukamaju memiliki 1,223 jiwa dengan rasio jenis kelamin 1.04 (laki-laki per perempuan). Kelompok usia produktif (25–54 tahun) mendominasi sekitar ~54% dari total penduduk, menunjukkan potensi tenaga kerja yang besar untuk pengembangan ekonomi desa.
+
+  Implikasi Kebijakan:
+  • Besarnya kelompok usia produktif (25–54 tahun) = modal utama pembangunan
+  • Perlu program pemberdayaan perempuan mengingat jumlah hampir setara
+  • Kelompok remaja (15–24 tahun) perlu program vokasi dan kewirausahaan
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BAB 2 — ANALISIS EKONOMI & UMKM
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Total UMKM Aktif    : 200 unit
+  Sektor Unggulan     : Pertanian & Perkebunan
+  Pertumbuhan UMKM    : +37,9% (2020–2024)
+  Pendapatan Rata-rata: Rp 2.600.000/bulan
+
+  Distribusi UMKM:
+  ┌─────────────────────────────────┬──────────┬──────────────────────┐
+  │ Jenis Usaha                     │ Jumlah   │ Persentase           │
+  ├─────────────────────────────────┼──────────┼──────────────────────┤
+  │ Pertanian & Perkebunan          │ 45 unit  │ 22,5%                │
+  │ Warung / Toko Kelontong         │ 38 unit  │ 19,0%                │
+  │ Kuliner / Makanan               │ 30 unit  │ 15,0%                │
+  │ Perdagangan Umum                │ 24 unit  │ 12,0%                │
+  │ Kerajinan Tangan                │ 22 unit  │ 11,0%                │
+  │ Peternakan                      │ 18 unit  │  9,0%                │
+  │ Jasa (Bengkel, Salon, dll)      │ 15 unit  │  7,5%                │
+  │ Perikanan                       │  8 unit  │  4,0%                │
+  └─────────────────────────────────┴──────────┴──────────────────────┘
+
+  Analisis:
+  Sektor ekonomi desa didominasi oleh Pertanian & Perkebunan (45 unit), diikuti Warung/Kelontong (38 unit) dan Kuliner/Makanan (30 unit). Total 200 unit UMKM aktif dengan pertumbuhan +37,9% (2020–2024). Pendapatan rata-rata warga mencapai Rp 2.600.000/bulan, meningkat +44,4% (2020–2024) dalam 5 tahun terakhir.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BAB 3 — ANALISIS SUMBER DAYA ALAM
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Total Nilai Ekonomi SDA: Rp 1.395.000.000/tahun
+  Sektor Terbesar        : Pertanian (Padi) — Rp 480 juta/tahun
+
+  Rincian Nilai Ekonomi:
+  ┌──────────────────────┬──────────────────────────┬──────────────────┐
+  │ Komoditas            │ Volume                   │ Nilai/Tahun      │
+  ├──────────────────────┼──────────────────────────┼──────────────────┤
+  │ Padi                 │ 120 Ha                   │ Rp 480.000.000   │
+  │ Sapi                 │ 85 ekor                  │ Rp 255.000.000   │
+  │ Jagung               │ 45 Ha                    │ Rp 135.000.000   │
+  │ Kambing              │ 210 ekor                 │ Rp 126.000.000   │
+  │ Ayam                 │ 1.500 ekor               │ Rp  90.000.000   │
+  │ Sayuran              │ 25 Ha                    │ Rp  75.000.000   │
+  │ Gula Merah           │ 12 unit produksi         │ Rp  72.000.000   │
+  │ Singkong             │ 30 Ha                    │ Rp  60.000.000   │
+  │ Anyaman Bambu        │ 15 unit produksi         │ Rp  54.000.000   │
+  │ Keripik Singkong     │ 8 unit produksi          │ Rp  48.000.000   │
+  └──────────────────────┴──────────────────────────┴──────────────────┘
+
+  Analisis:
+  Total nilai ekonomi sumber daya alam mencapai Rp 1.395.000.000/tahun. Sektor terbesar adalah Pertanian (Padi) — Rp 480 juta/tahun. Produk lokal seperti gula merah, keripik singkong, dan anyaman bambu memiliki potensi pengembangan yang signifikan melalui branding dan pemasaran digital.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BAB 4 — ANALISIS SURVEI WARGA (50 RESPONDEN)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Metode Pengumpulan Data:
+  • Kuesioner terstruktur (50 responden, usia 18–65 tahun)
+  • Wawancara mendalam dengan 5 perangkat desa
+  • Observasi langsung di 3 titik sentra ekonomi desa
+
+  Temuan Survei:
+  ┌──────────────────────────────────┬──────────────────────────────────┐
+  │ Indikator                        │ Hasil                            │
+  ├──────────────────────────────────┼──────────────────────────────────┤
+  │ Pekerjaan dominan                │ Petani (35%)                     │
+  │ Pendidikan terbanyak             │ SMP (30%) & SMA (30%)            │
+  │ Memiliki usaha sampingan         │ 45% responden                    │
+  │ Akses internet                   │ 62% responden                    │
+  │ Minat pelatihan digital          │ 65% (sangat minat + minat)       │
+  │ Masalah utama                    │ Modal usaha (30%)                │
+  │ Kepuasan layanan desa (1-10)     │ Rata-rata 7,2                    │
+  └──────────────────────────────────┴──────────────────────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BAB 5 — REKOMENDASI STRATEGIS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  🔴 PRIORITAS TINGGI — Rekomendasi 1: Program Akses Modal UMKM
+  ──────────────────────────────────────────────────────────────────────
+  Latar Belakang : Modal usaha menjadi masalah utama (Modal Usaha (30%))
+  Target         : 200 unit UMKM aktif
+  Waktu          : 6–12 bulan
+
+  Program yang Diusulkan:
+    1. Fasilitasi akses KUR (Kredit Usaha Rakyat) melalui BRI/BNI Unit Desa
+    2. Pembentukan Koperasi Simpan Pinjam berbasis RT/RW
+    3. Program dana bergulir dari APBDes untuk UMKM pemula
+    4. Pelatihan manajemen keuangan sederhana untuk pelaku UMKM
+
+  🔴 PRIORITAS TINGGI — Rekomendasi 2: Digitalisasi Pemasaran UMKM
+  ──────────────────────────────────────────────────────────────────────
+  Latar Belakang : Pemasaran menjadi masalah kedua (Pemasaran (25%)) + penetrasi internet 62%
+  Target         : 50% UMKM aktif di platform digital
+  Waktu          : 3–6 bulan
+
+  Program yang Diusulkan:
+    1. Pelatihan penggunaan marketplace (Shopee, Tokopedia, Bukalapak)
+    2. Pembuatan akun media sosial bisnis (Instagram, Facebook, TikTok Shop)
+    3. Workshop fotografi produk menggunakan smartphone
+    4. Pendampingan pembuatan konten promosi digital
+    5. Pembentukan grup WhatsApp Business komunitas UMKM desa
+
+  🟡 PRIORITAS MENENGAH — Rekomendasi 3: Pengembangan Produk Lokal Unggulan
+  ──────────────────────────────────────────────────────────────────────
+  Latar Belakang : Produk lokal (gula merah, keripik, anyaman) belum terstandarisasi
+  Target         : 3 produk unggulan bersertifikat
+  Waktu          : 6–12 bulan
+
+  Program yang Diusulkan:
+    1. Standardisasi kemasan produk dengan label dan branding desa
+    2. Pendaftaran PIRT (Pangan Industri Rumah Tangga) untuk produk makanan
+    3. Pengembangan varian produk keripik (rasa baru, ukuran berbeda)
+    4. Kolaborasi dengan pengrajin anyaman untuk produk premium
+    5. Pemasaran ke toko oleh-oleh dan hotel di Bogor
+
+  🟡 PRIORITAS MENENGAH — Rekomendasi 4: Peningkatan Kapasitas SDM
+  ──────────────────────────────────────────────────────────────────────
+  Latar Belakang : Keahlian dan SDM menjadi hambatan ke-4 (12% responden)
+  Target         : 100 warga terlatih/tahun
+  Waktu          : Berkelanjutan
+
+  Program yang Diusulkan:
+    1. Program pelatihan vokasi: menjahit, las, memasak, teknisi HP
+    2. Kelas literasi digital untuk warga usia 30–50 tahun
+    3. Pelatihan pertanian modern (pupuk organik, hidroponik sederhana)
+    4. Kerjasama dengan Dinas Tenaga Kerja untuk sertifikasi kompetensi
+    5. Program magang di UMKM sukses di kecamatan/kabupaten
+
+  🟢 PRIORITAS JANGKA PANJANG — Rekomendasi 5: Pengembangan Wisata Desa & Agrowisata
+  ──────────────────────────────────────────────────────────────────────
+  Latar Belakang : Potensi pertanian dan produk lokal belum dimanfaatkan untuk wisata
+  Target         : 1 destinasi wisata desa aktif
+  Waktu          : 12–24 bulan
+
+  Program yang Diusulkan:
+    1. Pemetaan potensi wisata alam dan budaya desa
+    2. Pengembangan paket agrowisata (panen padi, kebun sayur, peternakan)
+    3. Pembangunan pusat oleh-oleh produk lokal desa
+    4. Pelatihan pemandu wisata lokal
+    5. Promosi melalui media sosial dan platform wisata (Traveloka, Airbnb Experiences)
+
+  🟢 PRIORITAS JANGKA PANJANG — Rekomendasi 6: Infrastruktur Digital Desa
+  ──────────────────────────────────────────────────────────────────────
+  Latar Belakang : 38% warga belum memiliki akses internet
+  Target         : 80% warga akses internet pada 2026
+  Waktu          : 12–18 bulan
+
+  Program yang Diusulkan:
+    1. Pengajuan program internet desa ke Kominfo/BAKTI
+    2. Pembangunan WiFi publik di balai desa, pasar, dan sekolah
+    3. Program subsidi smartphone untuk pelaku UMKM
+    4. Pembentukan Relawan TIK Desa
+    5. Pengembangan website/aplikasi profil desa
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BAB 6 — KESIMPULAN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Desa Sukamaju memiliki fondasi ekonomi yang kuat berbasis pertanian dengan
+  tren pertumbuhan positif. Tiga faktor kunci keberhasilan pengembangan desa:
+
+  1. MODAL MANUSIA: Dominasi usia produktif (±54%) = aset utama pembangunan
+  2. DIGITALISASI  : Penetrasi internet 62% membuka peluang e-commerce UMKM
+  3. PRODUK LOKAL  : Keripik singkong, gula merah, anyaman = potensi ekspor
+
+  Dengan implementasi 6 rekomendasi strategis secara bertahap, Desa Sukamaju
+  berpotensi meningkatkan pendapatan rata-rata warga sebesar 30–50% dalam
+  3 tahun ke depan dan menjadi desa mandiri secara ekonomi.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAMPIRAN — DAFTAR PERTANYAAN KUESIONER SURVEI
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  BAGIAN A — DATA PRIBADI
+  A1. Nama (inisial)    : _______________
+  A2. Jenis Kelamin     : □ Laki-laki  □ Perempuan
+  A3. Usia              : ___ tahun
+  A4. Pendidikan        : □ Tidak Sekolah  □ SD  □ SMP  □ SMA/SMK  □ D3/S1+
+  A5. Status Pernikahan : □ Belum Menikah  □ Menikah  □ Janda/Duda
+
+  BAGIAN B — EKONOMI & PEKERJAAN
+  B1. Pekerjaan Utama   : □ Petani  □ Pedagang  □ Peternak  □ Pengrajin
+                          □ Buruh   □ PNS/TNI   □ IRT       □ Pelajar
+  B2. Punya usaha sampingan? □ Ya  □ Tidak
+      Jika Ya, jenis usaha: _______________
+  B3. Pendapatan bulanan (estimasi):
+      □ < Rp 500.000    □ Rp 500.000–1.000.000   □ Rp 1.000.000–2.000.000
+      □ Rp 2.000.000–3.000.000                   □ > Rp 3.000.000
+  B4. Sumber pendapatan utama: _______________
+
+  BAGIAN C — TEKNOLOGI & DIGITAL
+  C1. Apakah memiliki smartphone? □ Ya  □ Tidak
+  C2. Apakah memiliki akses internet? □ Ya  □ Tidak
+  C3. Platform yang digunakan: □ WhatsApp  □ Facebook  □ Instagram
+                                □ TikTok   □ Shopee    □ Lainnya: ___
+  C4. Minat pelatihan digital: □ Sangat Minat  □ Minat  □ Kurang Minat  □ Tidak
+
+  BAGIAN D — MASALAH & HARAPAN
+  D1. Masalah utama yang dihadapi:
+      □ Modal Usaha  □ Pemasaran  □ Infrastruktur  □ SDM/Keahlian
+      □ Teknologi    □ Akses Pasar
+  D2. Program yang paling dibutuhkan: _______________
+  D3. Kepuasan terhadap layanan desa (1–10): ___
+  D4. Saran untuk pengembangan desa: _______________
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Laporan ini dibuat oleh Tim KKN Universitas Nusantara
+  Desa Sukamaju, Kecamatan Cikaret, Kabupaten Bogor
+  © 2024 — Untuk keperluan akademik dan perencanaan desa
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
